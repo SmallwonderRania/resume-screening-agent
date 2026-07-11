@@ -1,0 +1,27 @@
+Maria Chen
+maria.chen@email.com | (555) 012-3344 | San Francisco, CA
+
+SUMMARY
+Senior Full Stack Engineer with 7 years of experience building and scaling
+web applications. Deep expertise in React, Node.js, and Python, with a
+track record of leading system design for high-traffic services.
+
+EXPERIENCE
+Senior Software Engineer, Northwind Logistics (2021 - Present)
+- Led system design for a new shipment-tracking service handling 2M
+  requests/day, built with Python (Flask) and PostgreSQL on AWS.
+- Built the customer-facing dashboard in React and TypeScript.
+- Set up CI/CD pipelines with GitHub Actions and Docker; cut deploy time 60%.
+- Mentored 3 junior engineers and ran weekly code review sessions.
+
+Software Engineer, Bramble Retail (2018 - 2021)
+- Built REST APIs in Node.js/Express backing the mobile checkout flow.
+- Migrated legacy MySQL database to PostgreSQL with zero downtime.
+- Worked in an Agile/Scrum team with two-week sprints.
+
+EDUCATION
+B.Sc. in Computer Science, University of Washington, 2018
+
+SKILLS
+React, TypeScript, Node.js, Python, Flask, PostgreSQL, AWS, Docker, CI/CD,
+system design, Agile, Scrum, REST API, Git, mentoring

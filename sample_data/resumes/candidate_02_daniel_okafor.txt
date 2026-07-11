@@ -1,0 +1,24 @@
+Daniel Okafor
+daniel.okafor@email.com | Austin, TX
+
+PROFESSIONAL SUMMARY
+Full Stack Engineer, 6 years experience, specializing in React front ends
+and Python backends. Comfortable owning features end to end.
+
+WORK HISTORY
+Full Stack Engineer — Ledger Health (2020 - Present)
+  Built patient portal features in React and Redux.
+  Designed backend services in Django with PostgreSQL.
+  Deployed to AWS using Docker and Terraform; built CI/CD with Jenkins.
+  Collaborated with product and design on roadmap planning.
+
+Backend Developer — Ridgeline Analytics (2017 - 2020)
+  Developed REST APIs in Python/Flask for internal reporting tools.
+  Introduced automated testing (pytest), raising coverage from 40% to 85%.
+
+EDUCATION
+Bachelor of Science, Computer Engineering, University of Texas at Austin (2017)
+
+TECHNICAL SKILLS
+Python, Django, Flask, React, Redux, PostgreSQL, AWS, Docker, Terraform,
+Jenkins, pytest, REST API, Agile

@@ -1,0 +1,26 @@
+Lena Novak
+lena.novak@email.com
+
+SUMMARY
+Product Manager with technical background, 5 years experience. Not an
+engineer, but has led engineering teams and speaks the language of
+system design and Agile delivery.
+
+EXPERIENCE
+Senior Product Manager, Harbor Goods (2021-Present)
+- Owned roadmap for a logistics platform; partnered with engineering on
+  system design tradeoffs for a React/Node.js/AWS stack.
+- Ran Agile/Scrum ceremonies for a team of 8 engineers.
+- Wrote requirements and coordinated stakeholder management across
+  sales, support, and engineering.
+
+Product Manager, Willow CRM (2019-2021)
+- Managed roadmap for CRM integrations (Salesforce, REST APIs).
+
+EDUCATION
+MBA, Kellogg School of Management, 2019
+B.A. Economics, University of Illinois, 2015
+
+SKILLS
+Product management, Agile, Scrum, stakeholder management, roadmapping,
+requirements gathering, Salesforce, leadership, communication

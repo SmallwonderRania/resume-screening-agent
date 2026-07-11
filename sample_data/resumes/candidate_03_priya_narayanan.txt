@@ -1,0 +1,23 @@
+Priya Narayanan
+priya.n@email.com | Remote
+
+SUMMARY
+Product-minded Full Stack Engineer with 5 years building web platforms.
+
+EXPERIENCE
+Full Stack Engineer, Fablehouse Media (2021-Present)
+- Own end-to-end feature delivery across a React/TypeScript frontend and
+  Node.js/Express backend.
+- Designed relational schema in PostgreSQL for a subscriptions system.
+- Wrote CI/CD pipelines (GitHub Actions) and containerized services with Docker.
+- Participate in Agile ceremonies; mentor 1 junior engineer.
+
+Software Engineer, Kettlebell Fitness App (2019-2021)
+- Built REST APIs for workout tracking; used AWS Lambda + DynamoDB.
+- Contributed to system design discussions for the v2 architecture.
+
+EDUCATION
+B.S. Computer Science, Georgia Institute of Technology, 2019
+
+SKILLS: React, TypeScript, Node.js, Express, PostgreSQL, AWS, Docker,
+CI/CD, REST API, system design, Agile, mentoring

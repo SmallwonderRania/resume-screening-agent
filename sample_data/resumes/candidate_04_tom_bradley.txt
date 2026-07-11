@@ -1,0 +1,17 @@
+Tom Bradley
+tbradley@email.com
+
+OBJECTIVE
+Junior developer looking to grow into a full stack role.
+
+EXPERIENCE
+Junior Web Developer, Local Goods Co-op (2023-Present)
+- Built small features in React for the co-op's ordering site.
+- Fixed bugs in a PHP-based inventory system.
+- Learning Python in spare time via online courses.
+
+EDUCATION
+Associate Degree in Web Development, Community College of Denver, 2023
+
+SKILLS
+HTML, CSS, JavaScript, React (basic), PHP, Git

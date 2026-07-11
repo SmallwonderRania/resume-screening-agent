@@ -1,0 +1,28 @@
+Javier Torres
+javier.torres@email.com | Miami, FL
+
+SUMMARY
+Full Stack Engineer, 8 years experience across startups and enterprise,
+strong generalist with React, Node.js, Python, and cloud infrastructure.
+
+EXPERIENCE
+Lead Software Engineer, Palmetto Fintech (2020-Present)
+- Own system design for the payments service (Python/Django, PostgreSQL).
+- Built customer dashboard in React/TypeScript with GraphQL API layer.
+- Deployed on AWS with Docker and Kubernetes; wrote Terraform modules.
+- CI/CD via GitHub Actions; mentor 4 engineers; run architecture reviews.
+
+Software Engineer II, BrightPath EdTech (2017-2020)
+- Built REST APIs in Node.js/Express for a K-12 learning platform.
+- Introduced automated testing and improved CI pipeline reliability.
+
+Software Engineer, freelance/startups (2016-2017)
+- Built MVPs in React and Flask for early-stage startups.
+
+EDUCATION
+B.Sc. Computer Science, Florida International University, 2016
+
+SKILLS
+React, TypeScript, Node.js, Express, Python, Django, Flask, GraphQL,
+REST API, PostgreSQL, AWS, Docker, Kubernetes, Terraform, CI/CD,
+system design, Agile, leadership, mentoring

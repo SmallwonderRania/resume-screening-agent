@@ -1,0 +1,21 @@
+Isabel Costa
+isabel.costa@email.com | Recent Graduate
+
+SUMMARY
+Recent Computer Science graduate seeking an entry-level software
+engineering role. Built several class and personal projects using
+modern web technologies.
+
+PROJECTS
+Campus Marketplace (personal project)
+- Built a marketplace app using React frontend and a Flask/PostgreSQL backend.
+- Deployed a demo version on a free AWS tier; used Git for version control.
+
+Coursework
+- Data Structures & Algorithms, Databases, Software Engineering, Web Development
+
+EDUCATION
+B.Sc. Computer Science, Arizona State University, 2024
+
+SKILLS
+React, Flask, PostgreSQL, Python, JavaScript, HTML, CSS, Git

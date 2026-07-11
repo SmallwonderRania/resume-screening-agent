@@ -1,0 +1,25 @@
+Oliver Bennett
+oliver.bennett@email.com | London, UK (open to remote US hours)
+
+SUMMARY
+Engineering Manager and hands-on Full Stack Engineer, 10 years experience.
+Balances technical leadership with continued hands-on contribution.
+
+EXPERIENCE
+Engineering Manager, Thistle Commerce (2019-Present)
+- Manage a team of 6 engineers building a React/Node.js e-commerce platform.
+- Personally own system design reviews and high-level architecture decisions.
+- Backend services in Python (Django) and Node.js on AWS with Docker/Kubernetes.
+- Drove adoption of CI/CD (GitHub Actions) and Agile/Scrum practices org-wide.
+- Regularly mentor engineers and run internal tech talks.
+
+Senior Software Engineer, Ferrow Digital (2014-2019)
+- Built REST and GraphQL APIs; worked with PostgreSQL and Redis.
+- Led migration from monolith to microservices architecture.
+
+EDUCATION
+B.Eng. Software Engineering, Imperial College London, 2014
+
+SKILLS
+React, Node.js, Python, Django, PostgreSQL, Redis, AWS, Docker, Kubernetes,
+GraphQL, REST API, CI/CD, system design, Agile, Scrum, leadership, mentoring

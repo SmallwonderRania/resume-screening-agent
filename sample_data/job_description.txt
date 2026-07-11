@@ -1,0 +1,33 @@
+Senior Full Stack Engineer
+TrailMark Software — Remote (US time zones)
+
+About the role:
+We're looking for a Senior Full Stack Engineer to help us rebuild our core
+logistics platform. You'll work across the stack, from React front ends to
+Python/Node services running on AWS, and partner closely with product and
+design to ship features that customers actually use.
+
+Requirements:
+- 5+ years of professional software engineering experience
+- Bachelor's degree in Computer Science or equivalent practical experience
+- Strong hands-on experience with React and modern JavaScript/TypeScript
+- Backend experience with Python (Django or Flask) or Node.js/Express
+- Solid understanding of REST API design and relational databases (PostgreSQL/MySQL)
+- Experience with AWS (EC2, S3, Lambda) and Docker-based deployments
+- Comfort with CI/CD pipelines and automated testing
+- Experience with system design and building scalable, maintainable services
+- Excellent communication skills and experience mentoring junior engineers
+- Familiarity with Agile/Scrum development practices
+
+Nice to have:
+- Experience with Kubernetes and Terraform
+- Exposure to machine learning or data pipelines
+- Prior experience at a startup or fast-growing company
+- Experience with GraphQL
+
+What you'll do:
+- Design and build new features end-to-end across the stack
+- Own system design decisions for services you build
+- Improve CI/CD pipelines and testing practices
+- Mentor junior engineers and participate in code reviews
+- Collaborate cross-functionally with product, design, and data teams

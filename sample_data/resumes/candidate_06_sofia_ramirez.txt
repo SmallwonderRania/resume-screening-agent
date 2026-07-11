@@ -1,0 +1,23 @@
+Sofia Ramirez
+sofia.ramirez@email.com | Chicago, IL
+
+SUMMARY
+Frontend-focused engineer with 4 years experience, strong in React and
+design systems; growing backend skills.
+
+EXPERIENCE
+Frontend Engineer, Northgate Media (2022-Present)
+- Built and maintained a component library in React and TypeScript.
+- Collaborated with designers using Figma; built accessible UI/UX patterns.
+- Consumed REST APIs; light Node.js scripting for build tooling.
+
+Frontend Developer, Studio Nine (2020-2022)
+- Implemented responsive layouts in React; introduced Tailwind CSS.
+- Worked in an Agile team with weekly sprints.
+
+EDUCATION
+B.A. in Interactive Media, DePaul University, 2020
+
+SKILLS
+React, TypeScript, Tailwind, Figma, UI/UX, REST API, Agile, Git,
+Node.js (basic)

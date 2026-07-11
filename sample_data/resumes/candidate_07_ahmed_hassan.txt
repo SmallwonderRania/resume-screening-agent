@@ -1,0 +1,23 @@
+Ahmed Hassan
+ahmed.hassan@email.com | New York, NY
+
+SUMMARY
+Backend and data engineer, 6 years experience. Deep Python and data
+pipeline expertise; limited frontend exposure.
+
+EXPERIENCE
+Data Engineer, Meridian Bank (2020-Present)
+- Built ETL pipelines in Python and Spark for regulatory reporting.
+- Designed data models in PostgreSQL; automated pipelines on AWS (Lambda, S3).
+- Introduced CI/CD for the data platform using Jenkins and Docker.
+
+Software Engineer, Quill Analytics (2018-2020)
+- Built internal REST APIs in Flask for data access.
+- Some early-career work with Django views (limited React exposure).
+
+EDUCATION
+B.Sc. Applied Mathematics, NYU, 2018
+
+SKILLS
+Python, Spark, ETL, PostgreSQL, AWS, Docker, CI/CD, Flask, Django,
+REST API, data engineering, data analysis

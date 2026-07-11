@@ -1,0 +1,23 @@
+Wendy Zhou
+wendy.zhou@email.com | Boston, MA
+
+SUMMARY
+Machine learning engineer, 4 years experience, primarily Python and ML
+tooling with limited full-stack web experience.
+
+EXPERIENCE
+ML Engineer, Alpine Health AI (2022-Present)
+- Built NLP models (PyTorch, scikit-learn) for clinical note classification.
+- Deployed models behind small Flask REST APIs on AWS Lambda.
+- Some exposure to Docker for packaging models.
+
+Data Scientist, Bramwell Insurance (2020-2022)
+- Built predictive models in Python (pandas, scikit-learn); used SQL
+  for data extraction.
+
+EDUCATION
+M.Sc. Data Science, Boston University, 2020
+
+SKILLS
+Python, PyTorch, TensorFlow, scikit-learn, NLP, machine learning, pandas,
+numpy, Flask, AWS, SQL, data analysis
