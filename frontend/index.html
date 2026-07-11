@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Screening Desk — Resume Screening Agent</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="deskglow"></div>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="eyebrow">AGENT&nbsp;04 · RELEVANCE RANKING</div>
+    <h1>The Screening Desk</h1>
+    <p class="tagline">Set the job description, drop in a stack of resumes, and get a ranked,
+      reasoned shortlist back — like a registrar sorting applications, minus the wait.</p>
+  </div>
+</header>
+
+<main class="desk">
+
+  <section class="blotter" id="input-desk">
+    <div class="card jd-card">
+      <div class="card-label"><span class="tag-num">01</span> Job Description</div>
+      <textarea id="jd-text" placeholder="Paste the job description here…"></textarea>
+      <div class="card-footrow">
+        <label class="file-chip">
+          <input type="file" id="jd-file" accept=".pdf,.docx,.txt" hidden>
+          <span>or upload a file (.pdf / .docx / .txt)</span>
+        </label>
+        <span id="jd-file-name" class="file-name"></span>
+      </div>
+    </div>
+
+    <div class="card drop-card">
+      <div class="card-label"><span class="tag-num">02</span> Resumes</div>
+      <div id="dropzone" class="dropzone">
+        <svg class="drop-icon" viewBox="0 0 48 48" fill="none"><path d="M24 6v24M24 6l-9 9M24 6l9 9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 30v6a4 4 0 0 0 4 4h24a4 4 0 0 0 4-4v-6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <p><strong>Drop resumes here</strong> or click to browse</p>
+        <p class="drop-hint">PDF, DOCX, or TXT · 10+ files supported</p>
+        <input type="file" id="resume-files" accept=".pdf,.docx,.txt" multiple hidden>
+      </div>
+      <ul id="file-list" class="file-list"></ul>
+    </div>
+  </section>
+
+  <section class="card mode-card">
+    <div class="card-label"><span class="tag-num">03</span> Scoring engine</div>
+    <div class="mode-toggle">
+      <button type="button" class="mode-opt active" data-mode="fast">
+        <span class="mode-name">Fast</span>
+        <span class="mode-desc">TF-IDF + keyword rules · offline, instant, free</span>
+      </button>
+      <button type="button" class="mode-opt" data-mode="deep">
+        <span class="mode-name">Deep — RAG + Groq</span>
+        <span class="mode-desc">Retrieves the most relevant excerpts, then an LLM judges fit</span>
+      </button>
+      <button type="button" class="mode-opt" data-mode="hybrid">
+        <span class="mode-name">Hybrid — Fast + Deep</span>
+        <span class="mode-desc">Runs both engines, then blends them into one final shortlist</span>
+      </button>
+    </div>
+    <div id="groq-key-row" class="groq-key-row hidden">
+      <input type="password" id="groq-key" placeholder="Groq API key (gsk_…)" autocomplete="off">
+      <span class="groq-hint">Free key at <a href="https://console.groq.com" target="_blank" rel="noopener">console.groq.com</a> ·
+        used for this run only, never stored. Or set <code>GROQ_API_KEY</code> before starting the server to skip this.</span>
+    </div>
+  </section>
+
+  <div class="run-row">
+    <button id="run-btn" class="stamp-btn">
+      <span class="stamp-btn-label">Screen Candidates</span>
+    </button>
+    <span id="run-status" class="run-status"></span>
+  </div>
+
+  <section id="results-section" class="results hidden">
+    <div class="results-header">
+      <div>
+        <div class="card-label"><span class="tag-num">04</span> Shortlist</div>
+        <p class="results-sub" id="results-sub"></p>
+      </div>
+      <div class="downloads">
+        <a href="/api/download/csv" id="dl-csv" class="dl-btn">Download CSV</a>
+        <a href="/api/download/json" id="dl-json" class="dl-btn">Download JSON</a>
+      </div>
+    </div>
+    <div id="tickets" class="tickets"></div>
+  </section>
+
+  <section class="method-note">
+    <div class="card-label"><span class="tag-num">＋</span> How scoring works</div>
+    <p><strong>Fast mode:</strong> TF-IDF + cosine similarity (45%), skill-taxonomy overlap (35%),
+      experience (10%), education (10%) — all computed locally, no API calls.</p>
+    <p><strong>Deep mode:</strong> each résumé is chunked, the chunks most relevant to the JD are
+      retrieved by TF-IDF search, and only those excerpts are sent to a Groq-hosted LLM
+      (<code>llama-3.3-70b-versatile</code>) to judge fit, catch synonyms, and write the reasoning.
+      Requires a Groq API key. Full write-up in <code>README.md</code>.</p>
+    <p><strong>Hybrid mode:</strong> runs Fast and Deep independently on the same résumés, then
+      blends each candidate's scores 50/50 into one final ranked list — matched/missing skills are
+      merged from both engines, so the shortlist reflects both the reproducible keyword baseline
+      and the LLM's judgment, not just whichever one you happened to pick. Requires a Groq API key.</p>
+  </section>
+
+</main>
+
+<footer class="deskfoot">Resume Screening Agent · built end-to-end for local use, no data leaves your machine.</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
